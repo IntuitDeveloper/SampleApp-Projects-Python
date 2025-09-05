@@ -33,7 +33,7 @@ body {
     background: white;
     padding: 30px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .step-container h2 {
@@ -77,7 +77,8 @@ select {
 .action-btn {
     width: 100%;
     padding: 12px;
-    background-color: #c41e3a;  /* Professional red color */
+    background-color: #c41e3a;
+    /* Professional red color */
     color: white;
     border: none;
     border-radius: 4px;
@@ -87,7 +88,8 @@ select {
 }
 
 .action-btn:hover {
-    background-color: #a01830;  /* Darker shade for hover */
+    background-color: #a01830;
+    /* Darker shade for hover */
     color: white;
 }
 
@@ -134,70 +136,84 @@ select {
     .container {
         padding: 10px;
     }
-    
+
     .step-container {
         padding: 15px;
     }
-    
+
     .step {
         padding: 15px;
     }
 }
 
-input[name='qbo_connect']    { 
-    color: white; 
-    background-color: #ff4444; 
-    font-size: xx-large; 
+input[name='qbo_connect'] {
+    color: white;
+    background-color: #ff4444;
+    font-size: xx-large;
 }
+
 input {
     margin-bottom: 20px;
 }
+
 /*
 input[name='asana_connect']{
     background-color: white; color: red; font-size: xx-large;
 } */
 body {
-   /* display: flex; */
+    /* display: flex; */
     justify-content: center;
-     margin: 0;
-     padding: 0;
+    margin: 0;
+    padding: 0;
     align-items: center;
-    background-color: #f4f4f4; /* Soft light gray background */
+    background-color: #f4f4f4;
+    /* Soft light gray background */
     min-height: 100vh;
     font-family: 'Helvetica'
 }
 
 form div p {
     font-size: 16px;
-    color: #555; /* Lighter text color */
+    color: #555;
+    /* Lighter text color */
     margin: 0;
     font-family: 'Helvetica'
 }
 
 form {
-    background-color: #fff; /* White background for the form */
+    background-color: #fff;
+    /* White background for the form */
     padding: 20px;
-    border-radius: 10px; /* Rounded corners */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    border-radius: 10px;
+    /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow */
     width: 100%;
-    max-width: 500px; /* Limit form width */
+    max-width: 500px;
+    /* Limit form width */
     margin-bottom: 20px;
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     font-family: 'Helvetica'
 }
 
 form div {
-display: flex;
-align-items: center; /* Vertically center the label and select */
-justify-content: flex-start;
-gap: 10px; /* Space between the label and dropdown */
-display: flex;
-flex-direction: column; /* Stack the child elements vertically */
-gap: 15px; /* Add space between label and input */
-width: 100%; /* Full width */
-font-family: 'Helvetica'
+    display: flex;
+    align-items: center;
+    /* Vertically center the label and select */
+    justify-content: flex-start;
+    gap: 10px;
+    /* Space between the label and dropdown */
+    display: flex;
+    flex-direction: column;
+    /* Stack the child elements vertically */
+    gap: 15px;
+    /* Add space between label and input */
+    width: 100%;
+    /* Full width */
+    font-family: 'Helvetica'
 }
+
 /*
  div { 
     
@@ -205,41 +221,55 @@ font-family: 'Helvetica'
     font-family: 'Helvetica';
     max-height: 200px; /* Adjust based on the desired height 
 }
-*/ 
-input[name='qbo_project']  { 
-    color: white; 
-    background-color: #ff4444; 
-    font-size: xx-large; 
+*/
+input[name='qbo_project'] {
+    color: white;
+    background-color: #ff4444;
+    font-size: xx-large;
 }
 
 .submit-btn img {
-    display: block; /* Remove extra space below the image */
-    max-width: 100%; /* Ensure image doesn't overflow */
+    display: block;
+    /* Remove extra space below the image */
+    max-width: 100%;
+    /* Ensure image doesn't overflow */
 }
 
-.proj-btn  { 
+.proj-btn {
     border-radius: 6px;
-    color: white; background-color: rgb(139, 0, 0); font-size:xx-large; 
+    color: white;
+    background-color: rgb(139, 0, 0);
+    font-size: xx-large;
 }
 
-label[name='qbo_selectcust']    { 
+label[name='qbo_selectcust'] {
     font-family: 'Helvetica';
-    height: 40px; /* Adjust dropdown height */
-    width: 200px; /* Adjust width */
-    line-height: 40px; /* Vertically center the text */
-    text-align: center; /* Horizontally center the text */
-    padding: 0; /* Remove extra padding */
+    height: 40px;
+    /* Adjust dropdown height */
+    width: 200px;
+    /* Adjust width */
+    line-height: 40px;
+    /* Vertically center the text */
+    text-align: center;
+    /* Horizontally center the text */
+    padding: 0;
+    /* Remove extra padding */
     border: 3px solid white;
-    color: RGB(139, 0, 0); background-color: white; font-size:x-large; 
+    color: RGB(139, 0, 0);
+    background-color: white;
+    font-size: x-large;
     display: block;
     margin-bottom: 10px;
     font-weight: 600;
 }
+
 select {
     font-family: 'Helvetica', sans-serif;
     font-size: medium;
-    width: 100%; /* Full width for the dropdown */
-    height: 40px; /* Set a fixed height */
+    width: 100%;
+    /* Full width for the dropdown */
+    height: 40px;
+    /* Set a fixed height */
     padding: 8px 10px;
     text-align: center;
     border-radius: 5px;
@@ -247,7 +277,95 @@ select {
     background-color: #f9f9f9;
     color: #333;
     margin: 0;
-    max-height: 150px; /* Limit the height of the dropdown to avoid overflow */
+    max-height: 150px;
+    /* Limit the height of the dropdown to avoid overflow */
     overflow-y: auto;
-    
+
+}
+
+.my-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.my-table th,
+.my-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.my-table th {
+    background-color: #343a40;
+    color: white;
+}
+
+.my-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.my-table tr:hover {
+    background-color: #ddd;
+}
+
+/* Invoice details styling */
+.invoice-details {
+    background-color: #e3f2fd;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #90caf9;
+    margin-top: 20px;
+}
+
+.invoice-details h3 {
+    margin: 0 0 15px 0;
+    color: #1565c0;
+}
+
+.invoice-info {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.invoice-info p {
+    margin: 8px 0;
+    padding: 0;
+}
+
+/* Deep link styling */
+.deep-link-section {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+    text-align: center;
+}
+
+.deep-link-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0077c5;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-bottom: 10px;
+}
+
+.deep-link-btn:hover {
+    background-color: #005a9e;
+    transform: translateY(-1px);
+    text-decoration: none;
+    color: white;
+}
+
+.deep-link-info {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+    font-style: italic;
 }
