@@ -156,10 +156,6 @@ input {
     margin-bottom: 20px;
 }
 
-/*
-input[name='asana_connect']{
-    background-color: white; color: red; font-size: xx-large;
-} */
 body {
     /* display: flex; */
     justify-content: center;

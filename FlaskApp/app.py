@@ -11,7 +11,6 @@ from intuitlib.client import AuthClient
 from intuitlib.enums import Scopes
 from quickbooks import QuickBooks
 from quickbooks.objects.customer import Customer
-# from asana.rest import ApiException
 from pprint import pprint
 from urllib.parse import urlencode
 from quickbooks.objects.item import Item
@@ -245,11 +244,6 @@ def callProjects():
         logger.error(f"Error in callProjects: {str(e)}")
         flash('Error fetching Projects. Please try again.')
         return redirect('/')
-
-# receive events from asana
-# hook_secret = None
-
-# @app.route("/create-webhook", methods=["GET", 'POST'])
 
 
 @app.route('/', methods=['GET', 'POST'])
