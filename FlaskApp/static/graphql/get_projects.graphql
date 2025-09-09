@@ -1,0 +1,49 @@
+query projectManagementProjects(
+  $first: PositiveInt!,
+  $after: String,
+  $filter: ProjectManagement_ProjectFilter!,
+  $orderBy: [ProjectManagement_OrderBy!]
+) {
+  projectManagementProjects(
+    first: $first,
+    after: $after,
+    filter: $filter,
+    orderBy: $orderBy
+  ) {
+    edges {
+      node {
+        id,
+        name,
+        description,
+        type,
+        status,
+        startDate,
+        completedDate,
+        dueDate,
+        assignee{
+            id
+        },
+        priority,
+        customer{
+            id
+        },
+        account{
+            id
+        }
+    addresses {
+            streetAddressLine1,
+            streetAddressLine2,
+            streetAddressLine3
+            state,
+            postalCode
+        }   
+      }
+    }
+     pageInfo {
+      hasNextPage
+      hasPreviousPage
+      startCursor
+      endCursor
+    }
+  }
+}

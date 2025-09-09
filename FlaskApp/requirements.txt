@@ -1,4 +1,5 @@
 flask==2.0.1
+werkzeug>=2.0,<2.1
 requests==2.26.0
 gql==3.0.0
 pyjwt==2.4.0
